@@ -1,0 +1,37 @@
+MODEL KIT COLLECTION -- BEST-EFFORT VALUATION
+Original Facebook Marketplace listing: https://www.facebook.com/share/14jf2JgxZZV/
+Condition assumed: fair-to-good (tired/crusty boxes) -- bases already set at that level
+Source: transparent heuristic model (NOT live eBay sold data)
+
+Rows parsed (with photo overlap): 242
+Unique kits after dedupe:         239
+
+Per-kit estimate (fair/good, sold individually):
+  median  : $11.00
+  mean    : $13.11
+  range   : $8 - $45
+
+Collection totals:
+  if sold individually & patiently : $3,133
+  realistic BULK-LOT realization   : $1,723  (x0.55 per-kit)
+
+Versus seller's ask:
+  seller wants $20/kit  ->  $4,780 total
+  individual-sale per-kit median    : $11.00
+  bulk-lot per-kit realization      : $7.21
+  -> ask is ~2.8x a realistic bulk per-kit price
+
+By pricing basis (count, median $):
+  marquee/licensed   n=16  median=$25
+  space              n=1   median=$20
+  glencoe_early      n=5   median=$18
+  modern             n=5   median=$17
+  common_148         n=19  median=$15
+  racer              n=6   median=$15
+  bomber_multi       n=13  median=$14
+  armor_artillery    n=7   median=$13
+  czech_shortrun     n=9   median=$13
+  common_172         n=133 median=$11
+  helicopter         n=11  median=$11
+  ship_boat          n=10  median=$11
+  desert_storm_acc   n=4   median=$8
